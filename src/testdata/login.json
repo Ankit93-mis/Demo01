@@ -1,0 +1,27 @@
+{
+"baseUrl": "https://www.saucedemo.com/",
+"PageTile": "Swag Labs" ,
+
+"validUser":{
+"username": "standard_user",
+"password": "secret_sauce"
+
+
+
+},
+
+"LockedUser":{
+"username": "locked_out_user",
+"password": "secret_sauce",
+"errorMessage": "Epic sadface: Sorry, this user has been locked out."
+
+
+},
+
+"InvaildUser":{
+"username": "invaild_user",
+"password": "invaild_user",
+"errorMessage": "Epic sadface: Username and password do not match any user in this service"
+}
+
+}
